@@ -1,0 +1,5 @@
+flowchart LR
+  B[Bronze\nraw_message + metadata] --> S[Silver\ncast + clean + deduplicate]
+  S --> Q[Great Expectations]
+  Q --> G[Gold\nKPI + features + predictions]
+

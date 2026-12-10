@@ -1,0 +1,4 @@
+-r base.txt
+streamlit>=1.38
+plotly>=5.24
+

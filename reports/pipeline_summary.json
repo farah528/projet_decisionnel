@@ -1,0 +1,21 @@
+{
+  "pipeline": {
+    "bronze": 1000000,
+    "silver": 1000000,
+    "rejected": 0,
+    "gold": 3000
+  },
+  "quality": {
+    "passed": true,
+    "checks": {
+      "required_not_null": true,
+      "event_id_unique": true,
+      "temperature_valid": true,
+      "speed_positive": true,
+      "torque_non_negative": true,
+      "timestamp_valid": true,
+      "failure_label_valid": true
+    },
+    "rows": 1000000
+  }
+}

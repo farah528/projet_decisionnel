@@ -1,0 +1,13 @@
+{
+  "suite_name": "ai4i_sensor_events",
+  "rules": [
+    "event_id non nul et unique",
+    "event_ts convertible en timestamp",
+    "air_temperature_k et process_temperature_k dans les bornes métier",
+    "rotational_speed_rpm strictement positif",
+    "torque_nm positif ou nul",
+    "machine_failure dans {0,1}"
+  ],
+  "note": "La validation exécutable est quality/validate.py; l'intégration Great Expectations s'exécute dans le conteneur Spark avec requirements/spark.txt."
+}
+

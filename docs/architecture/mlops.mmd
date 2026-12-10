@@ -1,0 +1,7 @@
+flowchart LR
+  G[Gold features] --> F[VectorAssembler]
+  F --> RF[Random Forest Spark MLlib]
+  RF --> E[Metrics]
+  E --> M[MLflow registry]
+  RF --> P[Gold predictions]
+

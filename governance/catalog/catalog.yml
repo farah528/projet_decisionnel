@@ -1,0 +1,11 @@
+datasets:
+  - name: sensor_events
+    description: Événements de capteurs AI4I ou synthétiques
+    source: AI4I 2020 / générateur local
+    format: CSV, JSON CDC, Delta
+    layers: [bronze, silver, gold]
+    quality: quality/expectations/ai4i_suite.json
+    owner: Farah OTARID / Nabila RIZQY
+    update_frequency: hourly
+    retention: 90 jours pour les événements synthétiques de démonstration
+

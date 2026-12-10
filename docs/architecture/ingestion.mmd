@@ -1,0 +1,7 @@
+flowchart LR
+  G[Generator / AI4I] --> P[(PostgreSQL)]
+  P --> D[Debezium PostgreSQL Connector]
+  D --> K[(Kafka KRaft)]
+  K --> DLQ[(pm.dlq)]
+  K --> S[Spark Streaming]
+

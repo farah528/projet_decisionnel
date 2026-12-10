@@ -1,0 +1,14 @@
+flowchart LR
+  G[Source AI4I / générateur synthétique] --> P[(PostgreSQL)]
+  P --> D[Debezium CDC]
+  D --> K[(Kafka KRaft)]
+  K --> S[Spark Structured Streaming]
+  S --> B[Delta Bronze]
+  B --> Si[Delta Silver + qualité]
+  Si --> Go[Delta Gold + cube SQL]
+  Go --> ML[Spark MLlib]
+  ML --> M[MLflow]
+  Go --> A[Streamlit]
+  K --> Pr[Prometheus]
+  Pr --> Gr[Grafana]
+

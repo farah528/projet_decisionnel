@@ -1,0 +1,10 @@
+flowchart TB
+  N[Docker network] --> PG[PostgreSQL]
+  N --> K[Kafka]
+  N --> C[Kafka Connect]
+  N --> SM[Spark master / worker]
+  N --> AF[Airflow]
+  N --> ML[MLflow]
+  N --> ST[Streamlit]
+  N --> MON[Prometheus / Grafana]
+
